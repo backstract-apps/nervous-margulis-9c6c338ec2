@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nervous-margulis-9c6c338ec2-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: nervous-margulis-9c6c338ec2
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
